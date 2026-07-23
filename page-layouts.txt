@@ -1,0 +1,529 @@
+# Page Layout Specifications
+## Detailed Layout Guide for 120-Page KDP Journal
+
+---
+
+## OVERALL DOCUMENT SPECS
+
+**Trim Size:** 6" × 9" (standard KDP)
+**Bleed:** 0.125" on all sides
+**Margins:** Top: 0.6" | Bottom: 0.6" | Left: 0.7" | Right: 0.5"
+**Font Family:** Calibri (or Georgia for serif alternative)
+**Body Font Size:** 11pt
+**Heading Size:** 16pt (main sections), 14pt (subsections)
+**Line Spacing:** 1.15 (promotes readability with lots of white space)
+**Color:** Black text on white background
+**Page Count:** Exactly 120 pages
+
+---
+
+## FRONT MATTER (Pages 1-6)
+
+### PAGE 1: TITLE PAGE
+```
+[Center, vertically centered]
+
+[Large decorative element or line - optional]
+
+SELF-REFLECTION
+JOURNAL
+52 Weeks of Personal Growth
+
+[2-3 line breaks]
+
+A guide to deep self-discovery and intentional living
+
+[2 line breaks]
+
+My name: _________________________________
+
+Start date: ________________________________
+```
+
+### PAGE 2: COPYRIGHT & EDITION
+```
+[Standard Legal Page]
+
+Self-Reflection Journal: 52 Weeks of Personal Growth
+
+Copyright © [Year]
+All rights reserved.
+
+ISBN: [If applicable]
+
+No part of this publication may be reproduced without permission.
+
+Printed on demand through Amazon KDP.
+
+[2-3 line breaks]
+
+This journal belongs to:
+
+________________________________
+
+
+Date started: ____________________
+```
+
+### PAGE 3: TABLE OF CONTENTS
+```
+[Centered heading]
+TABLE OF CONTENTS
+
+Introduction ............................ 4
+
+How to Use This Journal ................. 5
+
+Week 1-13 (Quarters 1) ................. 6-31
+
+Month 1 Review ......................... 32-33
+
+Week 14-26 (Quarter 2) ................. 34-59
+
+Month 2 Review ......................... 60-61
+
+Week 27-39 (Quarter 3) ................. 62-87
+
+Month 3 Review ......................... 88-89
+
+Week 40-52 (Quarter 4) ................. 90-115
+
+Reflection Resource Guide .............. 116-120
+```
+
+### PAGE 4: INTRODUCTION
+```
+[Centered, 14pt]
+INTRODUCTION
+
+[12pt body, justified alignment]
+
+Welcome to your year of self-discovery. This journal is not just a record 
+of your days—it's a mirror for your growth, a container for your dreams, 
+and a space for your most authentic self.
+
+Over the next 52 weeks, you'll explore your values, articulate your goals, 
+and track your evolution. Each weekly spread invites you to pause, reflect, 
+and reconnect with what matters most.
+
+[Line break]
+
+This journal is your sanctuary. There are no right answers here, only 
+your truth.
+
+[Line break]
+
+How to approach this practice:
+
+• Write honestly—no one else is reading this
+• There's no "correct" way to journal
+• Some weeks you'll write pages; others just sentences—both are valuable
+• Return to past entries; watch yourself grow
+• Use the prompts as starting points, not requirements
+
+[Line break]
+
+As you move through these pages, you're not just recording your life—
+you're actively shaping it.
+
+Let's begin.
+```
+
+### PAGE 5: HOW TO USE THIS JOURNAL
+```
+[Centered, 14pt]
+HOW TO USE THIS JOURNAL
+
+[11pt body]
+
+WEEKLY SPREADS (Left & Right Pages)
+Each two-page spread covers one week. The left page focuses on setting 
+intentions; the right page captures reflections and insights.
+
+LEFT PAGE: Your week ahead
+• Write your week number and date range
+• Set your theme or focus for the week
+• List intentions and goals
+• Use the full space to explore what you're working toward
+
+RIGHT PAGE: Your week in review
+• Reflect on how the week unfolded
+• Capture key moments and realizations
+• Document what you're grateful for
+• Record any insights for next week
+
+MONTHLY REVIEWS (Every 4-5 Weeks)
+Take a deeper dive into your progress:
+• Celebrate highlights and wins
+• Acknowledge challenges you've overcome
+• Assess personal growth
+• Adjust goals as needed
+
+REFLECTION PROMPTS (Scattered Throughout)
+When you need a starting point, these prompts guide deeper reflection:
+• Self-discovery questions
+• Goal-setting exercises
+• Gratitude practices
+• Challenge and growth explorations
+
+TIPS FOR SUCCESS:
+✓ Write by hand when possible—it deepens reflection
+✓ Revisit past entries monthly
+✓ There's no minimum or maximum to write
+✓ Be honest; this space is for you alone
+✓ Use colored pens if it inspires you
+✓ Date your entries for future reference
+
+This journal is a judgment-free zone. Make it yours.
+```
+
+### PAGE 6: BLANK SPACE
+[Full page for personal notes or artwork]
+
+---
+
+## MAIN CONTENT: WEEKLY SPREADS (Pages 7-104)
+
+### STANDARD WEEKLY SPREAD LAYOUT
+
+**[ODD PAGE - LEFT SIDE]**
+```
+Week _____ | Date: __________ to __________
+
+THEME OR FOCUS FOR THIS WEEK:
+_________________________________________________________________
+
+
+INTENTIONS FOR THIS WEEK:
+
+I am committed to:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+What I want to accomplish:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+Where I want to show up fully:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+[Large open writing space - approximately 150+ lines with thin guides]
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+[continuing for full page depth]
+```
+
+**[EVEN PAGE - RIGHT SIDE]**
+```
+REFLECTIONS ON THIS WEEK:
+
+What happened:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+How I felt:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+KEY MOMENT OR INSIGHT THIS WEEK:
+
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+WHAT I'M GRATEFUL FOR:
+
+1. _______________________________________________________________
+2. _______________________________________________________________
+3. _______________________________________________________________
+
+
+WHAT I'M LEARNING:
+
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+LOOKING AHEAD:
+
+What I'll do differently next week:
+_________________________________________________________________
+_________________________________________________________________
+```
+
+---
+
+## MONTHLY REVIEWS (Pages 32-33, 60-61, 88-89, 116-117)
+
+### MONTHLY REVIEW SPREAD (2 pages)
+
+**[ODD PAGE - LEFT SIDE]**
+```
+[Centered, 14pt]
+MONTH __________ REVIEW
+
+[11pt body]
+
+HIGHLIGHTS & WINS:
+
+What am I most proud of this month?
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+What went well:
+• _____________________________________________________________
+• _____________________________________________________________
+• _____________________________________________________________
+• _____________________________________________________________
+
+
+CHALLENGES I FACED:
+
+What was difficult:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+How I overcame it:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+```
+
+**[EVEN PAGE - RIGHT SIDE]**
+```
+PERSONAL GROWTH:
+
+How I've grown this month:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+New skills or insights:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+Patterns I noticed:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+GOALS FOR NEXT MONTH:
+
+Priority 1: ___________________________________________________
+Priority 2: ___________________________________________________
+Priority 3: ___________________________________________________
+
+
+What I want to focus on:
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+Affirmation for next month:
+_________________________________________________________________
+_________________________________________________________________
+
+
+[Decorative line or space for art/reflection]
+```
+
+---
+
+## BONUS REFLECTION PROMPTS (1 per page, scattered at pages 25, 40, 55, 70, 85, 100)
+
+### REFLECTION PROMPT PAGE TEMPLATE
+
+```
+[Centered, decorative line]
+
+[Centered, 14pt, Bold]
+DEEPER REFLECTION
+
+[Centered, 12pt]
+[Specific Reflection Question/Prompt]
+
+Date: _______________
+
+
+[Full page - approximately 200+ lines for writing]
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+[continuing throughout page]
+
+
+RELATED INSIGHTS OR CONNECTIONS:
+
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+[Optional decorative footer]
+```
+
+---
+
+## BACK MATTER (Pages 117-120)
+
+### PAGE 117-118: RESOURCE GUIDE
+```
+[Centered, 14pt]
+REFLECTION RESOURCE GUIDE
+
+[11pt body]
+
+SELF-DISCOVERY QUESTIONS:
+Use these to go deeper in any reflection...
+• What beliefs about myself am I ready to release?
+• When do I feel most alive and authentic?
+• What patterns keep showing up in my life?
+[Additional questions...]
+
+GOAL-SETTING FRAMEWORK:
+1. Clarify your intention
+2. Define success metrics
+3. Identify obstacles
+4. Create accountability
+5. Track progress
+
+GRATITUDE PRACTICE:
+Research shows daily gratitude shifts our neurochemistry.
+Try writing 3 things daily, or dive deeper once weekly.
+
+MINDFULNESS ANCHORS:
+• Breath work: 5 deep breaths before writing
+• Body scan: Notice tension, breathe into it
+• Presence: Set your phone aside; journal by hand
+• Intention: Begin each session with a purpose
+
+JOURNALING PROMPTS BY SEASON:
+Spring (Renewal): What am I ready to plant?
+Summer (Growth): Where do I want to expand?
+Fall (Harvest): What am I gathering?
+Winter (Rest): What am I releasing?
+```
+
+### PAGE 119-120: NOTES & INDEX
+```
+[Centered, 14pt]
+QUICK REFERENCE NOTES
+
+[Left column]
+Important dates:
+_________________________________
+_________________________________
+_________________________________
+
+People who matter:
+_________________________________
+_________________________________
+_________________________________
+
+[Right column]
+My core values:
+_________________________________
+_________________________________
+_________________________________
+
+My intentions:
+_________________________________
+_________________________________
+_________________________________
+
+[Half page - blank for additional notes]
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+```
+
+---
+
+## FORMATTING SPECIFICATIONS FOR WORD/GOOGLE DOCS
+
+**Paragraph Spacing:**
+- Before: 6pt
+- After: 6pt
+- Line spacing: 1.15
+
+**Section Headings:**
+- Font size: 14-16pt
+- Weight: Bold
+- Color: Black
+- Spacing after: 12pt
+
+**Body Text:**
+- Font size: 11pt
+- Weight: Regular
+- Color: Black
+- Alignment: Left-justified or justified
+
+**Writing Lines:**
+Method 1: Underscores
+`_________________________________________________________________`
+
+Method 2: Tab + Underscores (creates indent)
+`	_________________________________________________________________`
+
+Method 3: Paragraph Borders (creates thin line)
+- Use bottom border only, 0.5pt width
+
+**Page Breaks:**
+Insert section break between each week's spread for consistent formatting
+
+**Headers/Footers:**
+- First page different: Yes (no header on title page)
+- Header: "Self-Reflection Journal" (left), Week # (right)
+- Footer: Page number (centered), starting from page 7
+
+---
+
+## DESIGN VARIATIONS
+
+**Option 1: Lined Pages**
+Add thin ruling lines throughout for a guided feel
+
+**Option 2: Dotted Grid Background**
+Subtle background dots (light gray) for structure without lines
+
+**Option 3: Minimalist**
+Pure white with only prompt text (most open)
+
+**Option 4: Decorative**
+Add corner flourishes, section dividers, or thematic illustrations
+
+---
+
+**Use this guide to ensure consistency across all 120 pages**

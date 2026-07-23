@@ -1,0 +1,280 @@
+# KDP Publishing Checklist
+## Complete Ready-to-Publish Verification Guide
+
+---
+
+## PRE-PUBLISHING SETUP (Complete These First)
+
+### Content & Structure
+- [ ] Document contains exactly 120 pages
+- [ ] All pages are formatted consistently
+- [ ] Page numbers are correct and visible
+- [ ] Front matter is present (pages 1-6)
+- [ ] Main content spreads are complete (pages 7-104)
+- [ ] Monthly reviews are included (4 total)
+- [ ] Bonus reflection prompts are scattered throughout
+- [ ] Back matter is complete (pages 117-120)
+- [ ] No blank pages between sections
+- [ ] Headers and footers are consistent
+
+### Text & Formatting
+- [ ] All text is legible (minimum 10pt for body)
+- [ ] Font is standard and print-friendly (Calibri, Georgia, Times New Roman)
+- [ ] Line spacing is consistent throughout (1.15 recommended)
+- [ ] Margins are set correctly (0.6" top/bottom, 0.7" left/0.5" right)
+- [ ] No widows or orphans (single lines at page breaks)
+- [ ] Alignment is consistent (justified or left-aligned)
+- [ ] Color is suitable for grayscale printing (black text on white)
+- [ ] No light gray text that may not print clearly
+
+### Images & Graphics (if applicable)
+- [ ] All images are high resolution (300+ DPI)
+- [ ] Images are embedded (not linked)
+- [ ] Images are within trim area (not near edges)
+- [ ] Decorative elements don't interfere with text
+
+### Cover Coordination
+- [ ] Interior and cover spine width match
+- [ ] ISBN (if paperback) matches cover
+- [ ] Title and author names match cover exactly
+
+---
+
+## FILE CONVERSION & PREPARATION
+
+### Creating PDF from Word
+- [ ] All fonts are embedded (File → Options → Save → Embed fonts)
+- [ ] Export as PDF with these settings:
+  - [ ] Quality: High quality
+  - [ ] Include bookmarks (if using TOC)
+  - [ ] Include background colors and images
+  - [ ] No security restrictions
+- [ ] PDF file size is under 400 MB
+- [ ] Filename is simple and descriptive (e.g., "Journal-Interior-FINAL")
+
+### Creating PDF from Google Docs
+- [ ] Download as PDF
+- [ ] Verify formatting in downloaded PDF
+- [ ] Check that no text is cut off
+- [ ] Ensure all pages display correctly
+
+### Creating PDF from InDesign (Advanced)
+- [ ] Export as PDF with bleed settings
+- [ ] Color space: CMYK for professional quality
+- [ ] Resolution: 300 DPI minimum
+- [ ] Include bleed: 0.125"
+
+---
+
+## BLEED & TRIM SPECIFICATIONS
+
+- [ ] Bleed added to all edges: 0.125" (1/8 inch)
+- [ ] No critical content within 0.25" of trim edge
+- [ ] Bleed area contains color/images (not white)
+- [ ] Content stops 0.5" from trim edge minimum
+
+### How to Check Bleed in PDF:
+1. Open PDF in Adobe Reader
+2. Tools → Measure Tool
+3. Measure distance from edge to content
+4. Should be 0.125" of bleed + 0.375" safe zone
+
+---
+
+## FILE TECHNICAL SPECIFICATIONS
+
+### Dimensions
+- [ ] Document size: 6" × 9" (exactly)
+- [ ] With bleed: 6.25" × 9.25"
+- [ ] Page orientation: Portrait
+- [ ] All pages same size
+
+### Resolution & Quality
+- [ ] PDF resolution: 300 DPI (for print quality)
+- [ ] Color images: RGB or CMYK (CMYK preferred for prints)
+- [ ] Grayscale images: 300 DPI minimum
+- [ ] No low-resolution images (<150 DPI)
+
+### Color Specifications
+- [ ] Black text: RGB(0,0,0) or CMYK(0,0,0,100)
+- [ ] Avoid: PMS colors, spot colors
+- [ ] Consistent throughout document
+- [ ] Tests in both RGB and CMYK spaces
+
+### File Format
+- [ ] Format: PDF (not DOCX, EPUB, or other)
+- [ ] PDF version: 1.4 or higher (standard for KDP)
+- [ ] Not secured or password protected
+- [ ] No compression applied (maintains quality)
+
+---
+
+## KDP-SPECIFIC REQUIREMENTS
+
+### Account & ISBN
+- [ ] KDP account created and verified
+- [ ] ISBN obtained or requested from KDP
+- [ ] ISBN matches interior and cover
+- [ ] Author name consistent across all materials
+
+### Paperback (if applicable)
+- [ ] Page count: 120 pages exactly
+- [ ] Minimum page count: 24 pages (satisfied)
+- [ ] File format: PDF
+- [ ] Trim size: 6" × 9" (standard, most popular)
+- [ ] Paper color: White (for journals, color is optional)
+- [ ] Binding: Perfect bound recommended for journals
+
+### Print Options Setup
+- [ ] Paper quality selected: White or Cream
+- [ ] Trim size confirmed: 6" × 9"
+- [ ] Binding confirmed: Perfect Bound
+- [ ] Page count verified in system: 120
+
+---
+
+## PREVIEW & QUALITY ASSURANCE
+
+### KDP Preview Tool
+1. [ ] Upload PDF to KDP
+2. [ ] Run through KDP's automatic file checker
+3. [ ] Download KDP preview file
+4. [ ] Review in KDP preview tool (PC & mobile versions)
+5. [ ] Check these on preview:
+   - [ ] All pages visible and in order
+   - [ ] Text is readable and not cut off
+   - [ ] Images display correctly
+   - [ ] Page numbers accurate
+   - [ ] Headers/footers appear correctly
+   - [ ] No corruption or errors
+   - [ ] Colors print as expected
+   - [ ] Spreads align properly
+
+### Manual Quality Review
+- [ ] Print sample pages (or have KDP proof sent)
+- [ ] Pages are crisp and clear
+- [ ] No smudging or printing artifacts
+- [ ] Text alignment looks professional
+- [ ] Page breaks occur in natural places
+- [ ] Margins are adequate for writing space
+- [ ] Overall aesthetic matches vision
+
+### Technical Validation
+- [ ] Open PDF in multiple viewers:
+  - [ ] Adobe Reader
+  - [ ] Preview (Mac)
+  - [ ] Chrome/Firefox
+- [ ] Text is searchable (not scanned image)
+- [ ] Hyperlinks work (if included)
+- [ ] Bookmarks/TOC functional
+- [ ] No fonts missing or substituted
+
+---
+
+## DISTRIBUTION SETUP
+
+### Pricing
+- [ ] List price set: $_________ (typical: $9.99-$14.99 for journals)
+- [ ] Printing cost calculated by KDP
+- [ ] Profit margin acceptable
+- [ ] Price competitive in market
+
+### Metadata
+- [ ] Title entered exactly as on cover
+- [ ] Author name matches cover
+- [ ] Keywords selected: "self-reflection journal", "gratitude", "personal growth", "mindfulness"
+- [ ] Description written: 50-150 words about journal content
+- [ ] Category selected: Health & Wellness or Personal Development
+- [ ] BISAC category assigned: appropriate to journal type
+
+### Rights & Permissions
+- [ ] You own all content or have permissions
+- [ ] Copyright notice is accurate
+- [ ] No trademarked content without permission
+- [ ] Creative content properly attributed
+
+### Publishing Rights
+- [ ] Content is original or properly licensed
+- [ ] Not previously published elsewhere
+- [ ] KDP Select considered (30-day exclusive or wide distribution)
+- [ ] Rights fully owned by author/publisher
+
+---
+
+## FINAL CHECKS BEFORE PUBLISHING
+
+### 48-Hour Review
+- [ ] Wait 24 hours after uploading; review preview again
+- [ ] Check KDP status page for any warnings
+- [ ] Verify no technical issues noted by KDP system
+- [ ] Approve for publishing
+
+### Last-Minute Verification
+- [ ] PDF file confirmed as uploaded correctly
+- [ ] No notifications of errors from KDP
+- [ ] Pricing finalized
+- [ ] Author/title information correct
+- [ ] Ready date selected (immediate or scheduled)
+
+### Post-Publishing
+- [ ] Monitor first 48 hours for issues
+- [ ] Check Amazon listing after publication
+- [ ] Verify page preview displays correctly
+- [ ] Request author copies if desired
+- [ ] Promote on social media or author platform
+- [ ] Gather feedback from early readers
+
+---
+
+## TROUBLESHOOTING COMMON ISSUES
+
+### File Won't Upload
+- Solution: Ensure PDF is not password protected; try re-exporting with different settings
+
+### Text Appears Cut Off
+- Solution: Check margins; verify content is 0.375" from trim edge
+
+### Blurry or Low-Quality Print
+- Solution: Ensure 300 DPI resolution; compress less during export
+
+### Page Count Wrong
+- Solution: Verify page count in source file before exporting to PDF; KDP may count differently for front matter
+
+### Colors Print Differently Than Preview
+- Solution: Test with color proofs; adjust color profile in export settings
+
+### Fonts Not Available
+- Solution: Embed all fonts before exporting; consider using system-standard fonts
+
+---
+
+## RESOURCES
+
+**KDP Documentation:**
+- Print on Demand Specifications: https://kdp.amazon.com/en_US/help/topic/G200645300
+- File Requirements: https://kdp.amazon.com/en_US/help/topic/G200645310
+- Getting Started Guide: https://kdp.amazon.com/en_US/help/topic/GVP3T67CRGS2PJH
+
+**Design & Format Tips:**
+- Margins for 6x9: https://kdp.amazon.com/en_US/help/topic/G200727120
+- Image Guidelines: https://kdp.amazon.com/en_US/help/topic/G200723030
+
+**PDF Best Practices:**
+- Creating High-Quality PDFs: Adobe help documentation
+- PDF/X Standards: Industry standard for print
+
+---
+
+## SIGN-OFF
+
+- [ ] All items checked and verified
+- [ ] Ready for publication
+- [ ] Date: _______________
+- [ ] Publisher/Author Name: _________________________________
+
+**Approved for Publishing:** _______________
+
+---
+
+**Use this checklist every time you prepare a journal for KDP**
+**Last Updated: July 2026**
