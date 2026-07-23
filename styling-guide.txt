@@ -1,0 +1,406 @@
+# Styling Guide for KDP Journal Interior
+
+Professional typography and design specifications for your 120-page self-reflection journal.
+
+---
+
+## TYPOGRAPHY SPECIFICATIONS
+
+### Primary Font Family: Calibri
+- **Typeface:** Calibri (Microsoft standard, reliably available)
+- **Fallback:** Georgia or Times New Roman
+- **Reason:** Clean, readable, professional appearance; excellent print quality
+
+### Font Sizing
+
+| Element | Size | Weight | Style |
+|---------|------|--------|-------|
+| **Body Text** | 11pt | Regular | Normal |
+| **Main Headings** | 16pt | Bold | Normal |
+| **Section Headings** | 14pt | Bold | Normal |
+| **Subheadings** | 12pt | Bold | Normal |
+| **Page Numbers** | 10pt | Regular | Normal |
+| **Quotes/Callouts** | 11pt | Italic | Normal |
+| **Week Number** | 13pt | Bold | Normal |
+
+### Line Spacing
+- **Body Text:** 1.15 spacing (promotes readability with journal content)
+- **Headings:** Single (1.0)
+- **Large Writing Areas:** 1.15 (with underscores or borders for lines)
+
+### Paragraph Formatting
+- **Before Spacing:** 6pt
+- **After Spacing:** 6pt
+- **Alignment:** Justified or Left-aligned (consistent throughout)
+- **Indentation:** None (clean, modern look)
+
+---
+
+## COLOR SPECIFICATIONS
+
+### Text Color
+- **Body Text:** Black (RGB: 0, 0, 0 / CMYK: 0, 0, 0, 100)
+- **Headings:** Black (same as body)
+- **Accents (optional):** Dark Gray (RGB: 64, 64, 64)
+
+### Background Colors (Optional)
+- **Page Background:** White (RGB: 255, 255, 255)
+- **Accent Boxes (optional):** Light Gray (RGB: 240, 240, 240) or Cream (RGB: 250, 245, 235)
+- **Borders (optional):** Light Gray (RGB: 200, 200, 200)
+
+### Why Grayscale?
+- Prints affordably and professionally
+- Suitable for all printers
+- Professional appearance
+- Minimal color cost impact
+
+### Optional Color Accents (If Budget Allows)
+- **Header Bar:** Pale blue (RGB: 220, 235, 245)
+- **Accent Line:** Teal (RGB: 100, 150, 150)
+- **Emphasis Box:** Soft gold (RGB: 240, 220, 180)
+
+---
+
+## MARGIN & SPACING SPECIFICATIONS
+
+### Page Margins
+- **Top Margin:** 0.6"
+- **Bottom Margin:** 0.6"
+- **Left Margin (Gutter):** 0.7" (extra space for binding)
+- **Right Margin:** 0.5"
+
+### Content Spacing
+
+#### Between Major Sections
+- Space: 12pt (0.17")
+
+#### Between Paragraphs
+- Space: 6pt (0.08")
+
+#### Between Week Spreads
+- Page Break (hard break to new page)
+
+#### Writing Line Spacing
+- **Option 1:** Underscores with line spacing
+  ```
+  _________________________________________________________________
+  _________________________________________________________________
+  _________________________________________________________________
+  ```
+
+- **Option 2:** Bottom Border (0.5pt, light gray)
+  Paragraph with bottom border only
+
+- **Option 3:** Dotted Lines (using dots or dashes)
+  `.....................................................................`
+
+---
+
+## HEADER & FOOTER SPECIFICATIONS
+
+### Header (appears on all pages except title page)
+- **Content:** "Self-Reflection Journal" (left) | Week # (right)
+- **Font:** 10pt, regular
+- **Color:** Black
+- **Distance from top:** 0.3"
+
+### Footer (appears on all pages from page 7 onwards)
+- **Content:** Page number (centered)
+- **Font:** 10pt, regular
+- **Color:** Black
+- **Distance from bottom:** 0.3"
+
+### First Page Exception
+- No header or footer on title page
+
+---
+
+## CHAPTER/SECTION BREAKS
+
+### Major Section Heading
+```
+════════════════════════════════════════════════════════════
+
+MONTH ONE: GETTING TO KNOW YOURSELF
+
+════════════════════════════════════════════════════════════
+```
+
+### Week Header
+```
+Week 1 | Date: January 2 - January 8
+
+THEME: New Beginnings
+```
+
+### Styling Elements (Optional)
+- Decorative line above/below heading
+- Ornamental symbol: ⚬ ◆ ✦ ★ (choose one)
+- Page break before major sections
+
+---
+
+## WRITING SPACE LAYOUT
+
+### Weekly Spread Left Page (Intentions)
+
+```
+Week _____ | Date: __________ to __________
+
+THEME OR FOCUS FOR THIS WEEK:
+_________________________________________________________________
+
+
+INTENTIONS FOR THIS WEEK:
+
+I am committed to:
+_________________________________________________________________
+_________________________________________________________________
+
+
+[Large writing space with guides]
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+[continues to fill page]
+```
+
+### Weekly Spread Right Page (Reflections)
+
+```
+REFLECTIONS ON THIS WEEK:
+
+_________________________________________________________________
+_________________________________________________________________
+_________________________________________________________________
+
+
+KEY MOMENT OR INSIGHT:
+_________________________________________________________________
+_________________________________________________________________
+
+
+WHAT I'M GRATEFUL FOR:
+
+1. _______________________________________________________________
+2. _______________________________________________________________
+3. _______________________________________________________________
+```
+
+---
+
+## DESIGN VARIATIONS
+
+### Option 1: Minimalist (Recommended)
+- Clean white space
+- Black text only
+- Minimal decorative elements
+- Focus on content
+
+**Implementation:**
+- No background colors
+- No decorative lines
+- Simple underscores for writing lines
+- Page numbers only
+
+### Option 2: Structured (Guided Feel)
+- Light ruled lines throughout
+- Gray header bars for sections
+- Small decorative elements
+
+**Implementation:**
+- 0.5pt ruled lines under each writing area
+- Light gray background for prompts/headings
+- Subtle borders around major sections
+
+### Option 3: Decorative (Artistic)
+- Corner flourishes
+- Section dividers
+- Small illustrations
+- Calligraphic fonts for headings
+
+**Implementation:**
+- Decorative line dividers between sections
+- Corner ornaments (subtle, not overwhelming)
+- Custom calligraphic headers (or fancy fonts)
+- Small illustrations related to reflection themes
+
+### Option 4: Dotted Grid
+- Subtle background dot pattern
+- Flexible use of space
+- Modern aesthetic
+
+**Implementation:**
+- Light gray background with dots (0.125" spacing)
+- Maintain minimal text styling
+- Open spacing for flexibility
+
+---
+
+## TEXT HIERARCHY
+
+```
+MAIN HEADING
+═════════════════════════════════════════
+
+Subheading
+───────────────────────────────────────
+
+Body text paragraph flows normally here, with consistent font 
+size and line spacing throughout.
+
+Regular paragraph text with 11pt font and 1.15 line spacing 
+ensures excellent readability in print.
+
+Callout or Quote:
+"This is an important insight or inspirational quote that stands 
+out from regular body text."
+
+• Bullet points should use this format
+• Keep consistent with paragraph spacing
+• Use sparingly for readability
+```
+
+---
+
+## SPECIAL ELEMENTS
+
+### Quote/Affirmation Box
+```
+┌─────────────────────────────────────────┐
+│ "Your only limit is the story you tell  │
+│  yourself about who you are."           │
+│                              - Unknown  │
+└─────────────────────────────────────────┘
+```
+
+### Monthly Review Section Header
+```
+════════════════════════════════════════════════════════════
+MONTH REVIEW: [Month Name]
+════════════════════════════════════════════════════════════
+```
+
+### Reflection Prompt Box
+```
+★ DEEPER REFLECTION ★
+
+[Reflection Prompt]
+
+Date: _____________
+```
+
+---
+
+## PRINT SPECIFICATIONS
+
+### Paper Stock
+- **Weight:** 20lb (standard white)
+- **Finish:** Matte or smooth (not glossy)
+- **Color:** Bright white or cream (cream is easier on eyes)
+
+### Ink Coverage
+- **Text Ink:** Black (K)
+- **Background Colors:** Keep under 50% gray for economical printing
+- **Accent Colors:** 30-40% coverage maximum
+
+### Binding
+- **Type:** Perfect Bound (paperback)
+- **Spine Width:** Calculated by KDP based on page count
+- **Gutter Space:** 0.7" allows for binding fold
+
+### Printing Recommendations
+- **DPI:** 300 minimum (300 ideal, 600 if using images)
+- **Color Profile:** RGB or CMYK (CMYK for professional printers)
+- **Output:** Ensure no crop marks or bleeds visible in final print
+
+---
+
+## RESPONSIVE DESIGN CONSIDERATIONS
+
+### Font Scaling
+- Don't scale below 10pt (becomes unreadable in print)
+- Don't scale above 18pt for body content (takes too much space)
+
+### Line Length
+- Keep lines under 65 characters for readability
+- 6" × 9" trim size works well for this
+
+### White Space
+- Adequate white space (40% of page) is essential
+- Don't crowd content—leave breathing room
+
+### Image Size
+- Images should be 4-5" wide maximum (fits trim size)
+- Maintain 300 DPI minimum resolution
+
+---
+
+## CREATING YOUR STYLE GUIDE IN WORD
+
+### Setup Steps:
+1. Create a new document
+2. Go to Home → Styles → Manage Styles
+3. Create custom styles:
+   - "Body Text Journal" (11pt, Calibri, 1.15 spacing)
+   - "Journal Heading" (16pt, Calibri Bold)
+   - "Week Number" (13pt, Calibri Bold)
+   - "Journal Prompt" (11pt, Calibri Italic)
+
+4. Apply consistently throughout document
+
+### Pro Tip:
+Save your formatted template as a .docx to reuse for future journals.
+
+---
+
+## VISUAL HIERARCHY EXAMPLE
+
+```
+═══════════════════════════════════════════════════════════
+                    WEEK 1 REFLECTION                      
+═══════════════════════════════════════════════════════════
+
+Week 1 | Date: January 2 - January 8
+
+THEME: New Beginnings
+────────────────────────────────────────────────────────────
+
+This week I'm focusing on:
+
+_________________________________________________________________
+_________________________________________________________________
+
+
+Key areas of attention:
+
+1. Setting clear intentions
+2. Establishing daily practices
+3. Connecting with my purpose
+
+
+[Continues with writing space]
+```
+
+---
+
+## CONSISTENCY CHECKLIST
+
+Before finalizing your journal:
+
+- [ ] All body text is 11pt Calibri
+- [ ] All main headings are 16pt Bold
+- [ ] Line spacing is consistently 1.15
+- [ ] Margins match specifications (0.6" top/bottom, 0.7" left/0.5" right)
+- [ ] Page numbers appear from page 7 onward
+- [ ] Headers consistent on all applicable pages
+- [ ] No fonts lighter than regular weight (avoid thin/light)
+- [ ] Color scheme is consistent throughout
+- [ ] Writing lines are uniform and evenly spaced
+- [ ] All 120 pages are formatted identically (where applicable)
+
+---
+
+**This styling guide ensures your KDP journal looks professional and reads beautifully in print.**
+
+For implementation questions, refer to page-layouts.txt for specific formatting instructions.
